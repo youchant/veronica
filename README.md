@@ -1,3 +1,5 @@
+
+
 Veronica
 ========
 
@@ -7,7 +9,7 @@ A tiny, simple & powerful framework, to build web application.
 
 v2.0 will come!
 
-documents is improving...
+Documentation is improving...
 
 API: [go and see](http://gochant.github.io/veronica/api)
 
